@@ -16,8 +16,9 @@
 
  `.\RtxIoResourceExtractor.exe "D:\SteamLibrary\steamapps\common\Half-Life 2 RTX\rtx-remix\mods\hl2rtx\mod_01.pkg --force -o .\out`
 
-- Change the path to your actual hl2rtx path. 
-- Each time you run the command, increment `mod_01.pkg` up a number until you hit `mod_11.pkg`
+- 1. you need to create the `out` folder in the same directory as the rtxio tools
+- 2. Change the path to your actual hl2rtx path. 
+- 3. Each time you run the command, increment `mod_01.pkg` up a number until you hit `mod_11.pkg`
 
 7. Copy everything inside `.\out` to `Half-Life 2 RTX\rtx-remix\mods\hl2rtx\` and overwrite when asked.
 
