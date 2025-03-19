@@ -1,3 +1,4 @@
+## Installation
 1. Download [`dxvk-remix`](https://github.com/NVIDIAGameWorks/dxvk-remix/)
 
 <img width="751" alt="image" src="https://github.com/user-attachments/assets/a9c1bf6b-c8b5-40b2-927f-111b8cd658b0" />
@@ -21,3 +22,7 @@
 7. Open `GarrysModRTX\rtx.conf` and add `rtx.useObsoleteHashOnTextureUpload = True` and save the file (THIS WILL BREAK HASHES FOR OTHER MODS, BEWARE)
 
 8. Profit.
+ 
+ 
+## Why not copy the `hl2rtx` folder to Garry's Mod RTX without doing any of this?
+RTX IO does not seem to work correctly with Garry's Mod RTX, and as a result all assets are a blank material when loading into a map. This may change in the future
