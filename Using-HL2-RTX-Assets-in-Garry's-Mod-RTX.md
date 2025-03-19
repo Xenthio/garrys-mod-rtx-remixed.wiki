@@ -16,7 +16,7 @@
 
 5. Copy everything inside `.\out` to `Half-Life 2 RTX\rtx-remix\mods\hl2rtx\` and overwrite when asked.
 
-6. Copy the `D:\SteamLibrary\steamapps\common\Half-Life 2 RTX\rtx-remix\mods\hl2rtx` folder to `GarrysModRTX\rtx-remix\mods`
+6. Copy the `hl2rtx` folder from `Half-Life 2 RTX\rtx-remix\mods\` to `GarrysModRTX\rtx-remix\mods`
 
 7. Open `GarrysModRTX\rtx.conf` and add `rtx.useObsoleteHashOnTextureUpload = True` and save the file (THIS WILL BREAK HASHES FOR OTHER MODS, BEWARE)
 
