@@ -20,9 +20,7 @@
 
 6. Copy the `hl2rtx` folder from `Half-Life 2 RTX\rtx-remix\mods\` to `GarrysModRTX\rtx-remix\mods`
 
-7. Open `GarrysModRTX\rtx.conf` and add `rtx.useObsoleteHashOnTextureUpload = True` and save the file (THIS WILL BREAK HASHES FOR OTHER MODS, BEWARE)
-
-8. Profit.
+7. Profit.
  
  
 ## Why not copy the `hl2rtx` folder to Garry's Mod RTX without doing any of this?
