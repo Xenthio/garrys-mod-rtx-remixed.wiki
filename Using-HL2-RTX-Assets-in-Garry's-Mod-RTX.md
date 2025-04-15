@@ -18,7 +18,7 @@
 5. Copy everything inside `.\out` to `Half-Life 2 RTX\rtx-remix\mods\hl2rtx\` and overwrite when asked.
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/cea7cbb4-5426-4b4c-b4fd-062dff02e4dc" />
 
-6. Profit.
+6. Mount Half-Life 2: RTX in the Garry's Mod RTX Launcher
  
  
 ## Why can't I just mount Half-Life 2: RTX in the launcher without doing this?
