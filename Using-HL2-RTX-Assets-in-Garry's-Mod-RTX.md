@@ -18,10 +18,8 @@
 5. Copy everything inside `.\out` to `Half-Life 2 RTX\rtx-remix\mods\hl2rtx\` and overwrite when asked.
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/cea7cbb4-5426-4b4c-b4fd-062dff02e4dc" />
 
-6. Copy the `hl2rtx` folder from `Half-Life 2 RTX\rtx-remix\mods\` to `GarrysModRTX\rtx-remix\mods`
-
-7. Profit.
+6. Profit.
  
  
-## Why not copy the `hl2rtx` folder to Garry's Mod RTX without doing any of this?
-RTX IO does not seem to work correctly with Garry's Mod RTX, and as a result all assets are a blank material when loading into a map. This may change in the future
+## Why can't I just mount Half-Life 2: RTX in the launcher without doing this?
+RTX Remix currently has a bug where it will not mount any RTX IO mods when other normal mods are present. As a result all assets are a blank material when loading into a map. This may get fixed by NVIDIA in the future.
