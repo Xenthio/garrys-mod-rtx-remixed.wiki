@@ -1,5 +1,9 @@
-## Why can't I just mount Half-Life 2: RTX in the launcher without doing this?
+## FAQ
+### Why can't I just mount Half-Life 2: RTX in the launcher without doing this?
 RTX Remix currently has a bug where it will not mount any RTX IO mods when other normal mods are present. As a result all assets are a blank material when loading into a map. This may get fixed by NVIDIA in the future.
+
+### I followed the guide but some maps still have grey textures!
+The Half-Life 2: RTX demo has a lot of replacements outside of the demo chapters without any assets, leading to grey textures. This might be fixable with a script to remove the broken replacements. 
 
 ## Installation
 1. Download [`dxvk-remix`](https://github.com/NVIDIAGameWorks/dxvk-remix/)
