@@ -1,3 +1,6 @@
+## Why can't I just mount Half-Life 2: RTX in the launcher without doing this?
+RTX Remix currently has a bug where it will not mount any RTX IO mods when other normal mods are present. As a result all assets are a blank material when loading into a map. This may get fixed by NVIDIA in the future.
+
 ## Installation
 1. Download [`dxvk-remix`](https://github.com/NVIDIAGameWorks/dxvk-remix/)
 
@@ -19,7 +22,3 @@
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/cea7cbb4-5426-4b4c-b4fd-062dff02e4dc" />
 
 6. Mount Half-Life 2: RTX in the Garry's Mod RTX Launcher
- 
- 
-## Why can't I just mount Half-Life 2: RTX in the launcher without doing this?
-RTX Remix currently has a bug where it will not mount any RTX IO mods when other normal mods are present. As a result all assets are a blank material when loading into a map. This may get fixed by NVIDIA in the future.
