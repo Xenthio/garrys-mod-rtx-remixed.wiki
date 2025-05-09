@@ -20,7 +20,7 @@ The Half-Life 2: RTX demo has a lot of replacements outside of the demo chapters
 
 - 1. you need to create the `out` folder in the same directory as the rtxio tools
 - 2. Change the `D:\SteamLibrary\steamapps\common\Half-Life 2 RTX\rtx-remix\mods\hl2rtx\mod_00.pkg` path to your actual HL2 RTX install path. 
-- 3. Each time you run the command, increment `mod_00.pkg` up a number until you hit `mod_11.pkg`
+- 3. Each time you run the command, increment `mod_00.pkg` up a number until you hit `mod_14.pkg`
 
 5. Copy everything inside `.\out` to `Half-Life 2 RTX\rtx-remix\mods\hl2rtx\` and overwrite when asked.
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/cea7cbb4-5426-4b4c-b4fd-062dff02e4dc" />
