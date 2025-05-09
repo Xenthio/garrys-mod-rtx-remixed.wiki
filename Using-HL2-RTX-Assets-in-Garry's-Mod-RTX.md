@@ -25,4 +25,6 @@ The Half-Life 2: RTX demo has a lot of replacements outside of the demo chapters
 5. Copy everything inside `.\out` to `Half-Life 2 RTX\rtx-remix\mods\hl2rtx\` and overwrite when asked.
 <img width="905" alt="image" src="https://github.com/user-attachments/assets/cea7cbb4-5426-4b4c-b4fd-062dff02e4dc" />
 
-6. Mount Half-Life 2: RTX in the Garry's Mod RTX Launcher
+6. Delete the `mod_*.pkg` files after the copy is finished
+
+7. Mount Half-Life 2: RTX in the Garry's Mod RTX Launcher
