@@ -1,4 +1,2 @@
 - [x] Custom Fixed Function eye shader
     - Created a custom stdshader_dx6.dll that has a basic Eyes and EyeRefract shader for FF, its pretty broken atm, will need more work.
-- [ ] Remix API Lights
-    - In progress
