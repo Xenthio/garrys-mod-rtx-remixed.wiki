@@ -8,3 +8,4 @@
 | Addon | [[ARC9] Gunsmith Reloaded](https://steamcommunity.com/sharedfiles/filedetails/?id=2910537020) | Game freezes up on `Starting lua...` when loading into a map. <br>(can be worked around by typing `mat_dxlevel 95` in the console ingame, may cause other issues though) |
 | Addon | [[TFA] Left 4 Dead 2 - HQ Weapons Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3349875996) | Game freezes up on `Starting lua...` when loading into a map. <br>(can be worked around by typing `mat_dxlevel 95` in the console ingame, may cause other issues though) | 
 | Addon| [ULib](https://steamcommunity.com/workshop/filedetails/?id=557962238) | Reportedly causes stability issues but I have not verified myself yet | 
+| Addon | [ULTRAKILL Coin Mechanics](https://steamcommunity.com/sharedfiles/filedetails/?id=3013275618) | Causes skybox rendering issues | 
