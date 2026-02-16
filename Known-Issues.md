@@ -4,7 +4,6 @@
 - NPC Eyes do not render as the fixed function rendering fallback no longer exists (investigating)
 - Some maps are rasterized and also have vertex explosions.
 - Enabling `r_3dsky` causes flickering in some maps
-- Skinned meshes have unstable hashes
 
 ### Addons
 - High vram usage from addons like ARC9 or TFA as they precache textures on map load
