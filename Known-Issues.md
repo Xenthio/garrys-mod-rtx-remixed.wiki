@@ -8,4 +8,4 @@
 - High vram usage from addons like ARC9 or TFA as they precache textures on map load
 - Tactical RP scopes become invisible when using ADS
 
-More issues here: https://github.com/Xenthio/garrys-mod-rtx-remixed/issues
+[More issues here](https://github.com/Xenthio/garrys-mod-rtx-remixed/issues)
