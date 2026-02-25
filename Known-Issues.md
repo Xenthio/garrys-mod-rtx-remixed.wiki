@@ -1,7 +1,6 @@
 ### Vanilla
 - Shader skyboxes (gm_flatgrass, gm_construct, etc) cannot be interacted with and may have rendering issues
 - Some render targets (ADS scopes, whatever addons that rely on them) do not appear or behave strangely (investigating)
-- NPC Eyes do not render as the fixed function rendering fallback no longer exists (investigating)
 - Some maps are rasterized and also have vertex explosions.
 - Enabling `r_3dsky` causes flickering in some maps
 
