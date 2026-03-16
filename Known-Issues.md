@@ -1,7 +1,6 @@
 ### Vanilla
-- Shader skyboxes (gm_flatgrass, gm_construct, etc) cannot be interacted with and may have rendering issues
-- Some render targets (ADS scopes, whatever addons that rely on them) do not appear or behave strangely (investigating)
-- Some maps are rasterized and also have vertex explosions.
+- Shader skyboxes (gm_flatgrass, gm_construct, etc) cannot be interacted with and are replaced with the hammer default 2d skybox.
+- Some render targets (ADS scopes, whatever addons that rely on them) do not appear or behave strangely
 - Enabling `r_3dsky` causes flickering in some maps
 
 ### Addons
