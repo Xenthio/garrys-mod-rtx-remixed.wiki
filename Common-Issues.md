@@ -5,5 +5,6 @@
 
 ### Addons
 - Tactical RP scopes become invisible when using ADS
+- Scopes do not work correctly for MW Base
 
 [More issues here](https://github.com/Xenthio/garrys-mod-rtx-remixed/issues)
